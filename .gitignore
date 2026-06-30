@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# React Native
+.expo/
+dist/
+web-build/
+
+# Native
+android/.gradle/
+android/app/build/
+ios/Pods/
+ios/build/
+*.xcworkspace
+!default.xcworkspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Env
+.env
+.env.*
+
+# Logs
+*.log
